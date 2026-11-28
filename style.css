@@ -48,6 +48,14 @@ a { color: var(--accent); }
 .app p { margin: 0; color: var(--muted); font-size: 15px; }
 .hero-icon { width: 128px; height: 128px; border-radius: 28px; margin-bottom: 24px; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
 ul { padding-left: 22px; }
+.feature { margin: 56px 0; }
+.feature h2 { margin: 0 0 6px; }
+.feature p { margin: 0 0 18px; color: var(--muted); }
+.feature img {
+  display: block; width: 100%; height: auto;
+  border-radius: 14px; border: 1px solid var(--rule);
+  box-shadow: 0 12px 40px rgba(0,0,0,.14);
+}
 .links { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 32px; }
 footer.site { border-top: 1px solid var(--rule); padding: 28px 0 40px; font-size: 14px; color: var(--muted); }
 footer.site p { margin: 4px 0; color: var(--muted); }
